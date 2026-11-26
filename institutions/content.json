@@ -1,0 +1,587 @@
+{
+  "en": {
+    "language_name": "English",
+    "language_short": "EN",
+    "og_locale": "en_US",
+    "title": "TeacherPalette for Institutions | Mac Teaching Tools for Schools & Organizations",
+    "description": "Explore TeacherPalette Pro for schools, universities, training providers, and companies. Annotate Mac screens, run live demos, and ask about licensing and deployment.",
+    "skip": "Skip to main content",
+    "language": "Language",
+    "theme": "Toggle dark mode",
+    "menu": "Menu",
+    "features_nav": "Features",
+    "pricing_nav": "Pricing",
+    "label": "For Institutions",
+    "resources_nav": "Resources",
+    "help_nav": "Help & Tips",
+    "privacy_nav": "Privacy",
+    "terms_nav": "Terms",
+    "footer_nav": "Footer navigation",
+    "eyebrow": "TeacherPalette for Institutions",
+    "headline": "Empower educators.",
+    "headline_accent": "Make every explanation count.",
+    "hero_description": "A professional Mac teaching and presentation toolkit for schools, universities, training institutions, and organizations.",
+    "pricing_cta": "Contact for Pricing",
+    "demo_cta": "Request a Demo",
+    "hero_alt": "TeacherPalette running on a Mac, an external display, and an iPad connected through Sidecar",
+    "adoption_title": "Used by schools and companies in Japan, South Korea, and the United States.",
+    "adoption_copy": "Educators and teams use TeacherPalette for classroom teaching, staff training, presentations, and live software demos.",
+    "audience_title": "Who it’s for",
+    "audiences": [
+      [
+        "Schools & Universities",
+        [
+          "Classroom teaching",
+          "Interactive lessons",
+          "Lectures and presentations",
+          "Digital whiteboards"
+        ]
+      ],
+      [
+        "Training & Education Institutions",
+        [
+          "Technical training",
+          "Software demonstrations",
+          "Hands-on workshops",
+          "Instructor-led courses"
+        ]
+      ],
+      [
+        "Corporate Teams",
+        [
+          "Internal training",
+          "Employee onboarding",
+          "Product demonstrations",
+          "Professional presentations"
+        ]
+      ]
+    ],
+    "toolkit_title": "One toolkit for better explanations",
+    "chapters": [
+      [
+        "Draw directly on what you teach",
+        "Use Screen Annotation to mark up slides, code, and live applications on your Mac as you explain. With an iPad connected through Sidecar, you can annotate with Apple Pencil.",
+        "TeacherPalette’s drawing palette with annotations on a Mac screen"
+      ],
+      [
+        "Guide attention through live demos",
+        "Use Spotlight, Laser Pointer, and Cursor Highlight to show where to look. With Magnifier, zoom in on a line of code or a small control. Use Quick Timer to set a pace for hands-on exercises and breaks.",
+        "TeacherPalette’s Spotlight and Magnifier in use"
+      ],
+      [
+        "Work through ideas on a whiteboard",
+        "Use the interactive Whiteboard to sketch diagrams and develop ideas across pages. Import a PDF, annotate it as you teach, and export the marked-up material to share.",
+        "TeacherPalette’s whiteboard and PDF annotation tools"
+      ]
+    ],
+    "licensing_title": "Simple licensing. Flexible deployment.",
+    "licensing_copy": "TeacherPalette Pro is a separate institutional app. Your organization purchases licenses for deployment. The standard TeacherPalette app is available on the public Mac App Store with monthly and annual subscriptions.",
+    "license_items": [
+      [
+        "Apple School Manager",
+        "Schools can purchase TeacherPalette Pro as a Custom App through Apps and Books once it’s available to their organization. Deployment depends on your Apple setup and device-management policies."
+      ],
+      [
+        "One-Time Purchase",
+        "Purchase institutional licenses once for the number your organization needs."
+      ],
+      [
+        "No Recurring Subscription Fees",
+        "There are no monthly or annual subscription fees for institutional licenses."
+      ],
+      [
+        "Flexible Licensing",
+        "Plan for the number of licenses you need today and get in touch if your organization needs more later."
+      ],
+      [
+        "Direct Developer Support",
+        "Talk directly with Aaron Kim, the developer, about setup, support, and feature requests."
+      ]
+    ],
+    "setup_title": "How to get started",
+    "steps": [
+      [
+        "Get in Touch",
+        "Share your organization’s name, what you plan to use TeacherPalette for, and your estimated license count, if known."
+      ],
+      [
+        "Explore TeacherPalette",
+        "Discuss your teaching environment and requirements. I can arrange an online demo if it would help."
+      ],
+      [
+        "Institutional Setup",
+        "For schools using Apple School Manager, I use your Organization ID to prepare Custom App distribution. For companies, I’ll discuss deployment options with you."
+      ],
+      [
+        "Purchase & Deploy",
+        "Once the app is available to your organization, purchase licenses through the agreed channel and deploy them to your Macs using your organization’s device-management process."
+      ]
+    ],
+    "quote_title": "Institutional Pricing",
+    "quote_lead": "One-time purchase. No recurring subscription fees.",
+    "quote_copy": "I can offer more competitive pricing based on the number of users who need a license. Share your estimated license count and deployment needs for a quote.",
+    "quote_subscription": "Monthly and annual subscriptions are available in the standard TeacherPalette app.",
+    "app_store_cta": "Download on the Mac App Store",
+    "quote_cta": "Contact for Pricing",
+    "founder_role": "Technical instructor and independent app developer",
+    "founder_title": "Built by an educator, for educators.",
+    "founder_intro": "I’m Aaron Kim, a technical instructor at Salesforce and an independent app developer based in Osaka, Japan.",
+    "founder_story": "I built TeacherPalette from experience teaching technical courses, giving presentations, and running live software demonstrations. It helps educators explain complex ideas clearly while working with the tools and materials they already use.",
+    "founder_feedback": "I welcome feedback and feature requests from educators and IT teams. Your experience in the classroom or training room helps shape what I improve next.",
+    "founder_independent": "I develop and support TeacherPalette as an independent project.",
+    "founder_website": "Developer website",
+    "demo_title": "Let’s explore how TeacherPalette can support your educators.",
+    "demo_copy": "I’d be happy to arrange an online demonstration, answer your questions, and learn more about your organization’s teaching environment.",
+    "video_id": "lZIGgZw1wJ8",
+    "video_label": "Watch the TeacherPalette introduction on YouTube",
+    "video_title": "TeacherPalette product introduction (English)",
+    "faq_title": "Institutional FAQ",
+    "faq": [
+      [
+        "How can our school purchase TeacherPalette?",
+        "Send me your Apple School Manager Organization ID during setup. Once TeacherPalette Pro is assigned to your school and available in Apps and Books, an authorized administrator can purchase licenses under Custom Apps. App availability and deployment depend on your Apple setup."
+      ],
+      [
+        "Can we use a subscription?",
+        "Yes. Download the standard TeacherPalette app directly from the public Mac App Store and choose a monthly or annual plan. TeacherPalette Pro institutional licenses are available as a one-time purchase."
+      ],
+      [
+        "How much does the institutional license cost?",
+        "I can offer more competitive pricing depending on how many people will use TeacherPalette. Please share your estimated license count and deployment plans for a quote."
+      ],
+      [
+        "Can we purchase additional licenses later?",
+        "Yes. Get in touch when you need more licenses and I’ll guide you through the purchase options for your organization."
+      ],
+      [
+        "Can companies and training institutions use TeacherPalette?",
+        "Yes. Tell me about your training and device-management setup so I can advise you on purchase and deployment options."
+      ],
+      [
+        "Can we request an online demonstration?",
+        "Yes. Choose Online Demonstration when you get in touch, and share any specific workflows you’d like to see."
+      ],
+      [
+        "Can we submit feature requests?",
+        "Yes. I welcome requests from educators, presenters, and IT teams. Tell me what you’re trying to accomplish and where your current workflow gets difficult."
+      ],
+      [
+        "What is the difference between the regular and institutional versions?",
+        "The public Mac App Store app includes individual purchase options and manages access in the app. TeacherPalette Pro is a separate institutional app with its teaching and presentation tools unlocked through the institutional purchase."
+      ]
+    ],
+    "contact_title": "Get in touch",
+    "contact_copy": "Tell me how your organization plans to use TeacherPalette. I can help with a quote, a demo, or deployment questions.",
+    "form_instructions": "Fields marked * are required.",
+    "name_label": "Name",
+    "organization_label": "Organization",
+    "email_label": "Work Email",
+    "role_label": "Role",
+    "seats_label": "Estimated Number of Licenses",
+    "inquiry_label": "Inquiry Type",
+    "select_label": "Select an option",
+    "not_sure": "Not Sure",
+    "inquiry_types": [
+      "Institutional Pricing",
+      "Online Demonstration",
+      "Apple School Manager Deployment",
+      "General Inquiry"
+    ],
+    "message_label": "Message",
+    "submit_label": "Send inquiry",
+    "email_subject": "TeacherPalette Pro institutional inquiry",
+    "sending": "Sending…",
+    "sent": "Your inquiry has been sent.",
+    "send_error": "Unable to send. Please try again or email support@teacherpalette.com."
+  },
+  "ja": {
+    "language_name": "日本語",
+    "language_short": "日本語",
+    "og_locale": "ja_JP",
+    "title": "教育機関・法人向けTeacherPalette | Mac授業支援・研修ツール",
+    "description": "学校・大学・研修機関・企業向けのMac授業支援ツール。画面への書き込みやデモに使えるTeacherPalette Proのライセンス、導入方法、お見積もりをご案内します。",
+    "skip": "本文へ移動",
+    "language": "言語",
+    "theme": "ダークモードを切り替える",
+    "menu": "メニュー",
+    "features_nav": "機能",
+    "pricing_nav": "価格",
+    "label": "教育機関・法人向け",
+    "resources_nav": "活用情報",
+    "help_nav": "ヘルプ",
+    "privacy_nav": "プライバシー",
+    "terms_nav": "利用規約",
+    "footer_nav": "フッターナビゲーション",
+    "eyebrow": "教育機関・法人向け TeacherPalette",
+    "headline": "教える人を支え、",
+    "headline_accent": "伝える力をもっと豊かに。",
+    "hero_description": "学校、大学、教育機関、企業の授業・研修・プレゼンテーションを支援するMac専用ツールキット。",
+    "pricing_cta": "導入・お見積もりのご相談",
+    "demo_cta": "オンラインデモのご相談",
+    "hero_alt": "Mac、外部ディスプレイ、Sidecarで接続したiPadでのTeacherPaletteの使用例",
+    "adoption_title": "日本・韓国・米国の学校や企業で活用されています。",
+    "adoption_copy": "TeacherPaletteは、授業や社内研修、プレゼンテーション、ソフトウェアの実演などに活用されています。",
+    "audience_title": "活用シーン",
+    "audiences": [
+      [
+        "学校・大学",
+        [
+          "教室での授業",
+          "双方向の授業",
+          "講義・プレゼンテーション",
+          "デジタルホワイトボードの活用"
+        ]
+      ],
+      [
+        "研修・教育機関",
+        [
+          "技術研修",
+          "ソフトウェアのデモ",
+          "ハンズオンワークショップ",
+          "講師主導の研修"
+        ]
+      ],
+      [
+        "企業のチーム",
+        [
+          "社内研修",
+          "新入社員のオンボーディング",
+          "製品デモ",
+          "業務でのプレゼンテーション"
+        ]
+      ]
+    ],
+    "toolkit_title": "わかりやすく伝えるためのツールを、ひとつに",
+    "chapters": [
+      [
+        "説明している画面に、そのまま書き込む",
+        "スライドやコード、操作中のアプリに、画面注釈ツールで直接書き込めます。Sidecarで接続したiPadから、Apple Pencilで書き込むこともできます。",
+        "Macの画面への書き込みとTeacherPaletteの描画パレット"
+      ],
+      [
+        "デモの見どころに視線を集める",
+        "スポットライト、レーザーポインタ、カーソルハイライトで注目箇所を示し、細かい操作やコードの一行は拡大鏡で見せられます。実習や休憩の時間管理にはクイックタイマーを使えます。",
+        "TeacherPaletteのスポットライトと拡大鏡"
+      ],
+      [
+        "ホワイトボードで考え方を伝える",
+        "デジタルホワイトボードに図を描き、ページを使い分けながら説明できます。PDF教材を読み込んで書き込みを加え、注釈付きの資料として書き出せます。",
+        "TeacherPaletteのホワイトボードとPDF注釈ツール"
+      ]
+    ],
+    "licensing_title": "シンプルなライセンスと柔軟な導入",
+    "licensing_copy": "TeacherPalette Proは、教育機関や法人がライセンスを購入し、組織内で配布するための専用アプリです。Mac App Storeで公開している一般向けのTeacherPaletteでは、月額・年額のサブスクリプションもご利用いただけます。",
+    "license_items": [
+      [
+        "Apple School Manager",
+        "学校では、組織向けに提供が開始された後、Apple School Managerの「Appとブック」からカスタムAppとして購入できます。配布方法はApple環境や端末の管理方針によって異なります。"
+      ],
+      [
+        "買い切り型ライセンス",
+        "組織で必要な数のライセンスを一度の支払いで購入できます。"
+      ],
+      [
+        "定期的なサブスクリプション料金なし",
+        "機関向けライセンスには月額・年額のサブスクリプション料金がかかりません。"
+      ],
+      [
+        "必要な数から導入",
+        "利用規模に合ったライセンス数をご検討いただけます。導入後の追加購入についてもご相談ください。"
+      ],
+      [
+        "開発者による直接サポート",
+        "導入方法や使い方、機能のご要望について、開発者のAaron Kimに直接ご相談いただけます。"
+      ]
+    ],
+    "setup_title": "導入までの流れ",
+    "steps": [
+      [
+        "お問い合わせ",
+        "学校名・法人名、ご利用目的、導入予定のライセンス数をお知らせください。ライセンス数が未定でもご相談いただけます。"
+      ],
+      [
+        "機能と活用方法の確認",
+        "授業や研修の環境、ご要望をお聞きします。必要に応じてオンラインデモをご案内します。"
+      ],
+      [
+        "導入の準備",
+        "Apple School Managerをご利用の学校には、組織IDをもとにカスタムAppの配布を準備します。企業にはご利用環境に応じた導入方法をご案内します。"
+      ],
+      [
+        "購入と配布",
+        "組織向けにアプリが利用可能になったら、ご案内した方法でライセンスを購入し、組織の端末管理手順に沿ってMacに配布します。"
+      ]
+    ],
+    "quote_title": "教育機関・法人向けライセンス",
+    "quote_lead": "サブスクリプション不要の買い切り型ライセンス。",
+    "quote_copy": "ご利用人数に応じて、より有利な価格をご提案いたします。導入予定のライセンス数とご利用環境をお知らせいただければ、お見積もりいたします。",
+    "quote_subscription": "月額・年額のサブスクリプションは、一般向けのTeacherPaletteでご利用いただけます。",
+    "app_store_cta": "Mac App Storeからダウンロード",
+    "quote_cta": "お見積もり・導入のご相談",
+    "founder_role": "テクニカルインストラクター・個人開発者",
+    "founder_title": "教える人が、教える人のために。",
+    "founder_intro": "大阪を拠点にSalesforceのテクニカルインストラクターとして活動する、個人開発者のAaron Kimです。",
+    "founder_story": "技術研修やプレゼンテーション、ソフトウェアのデモの経験をもとに、普段お使いの資料やアプリで複雑な内容をわかりやすく伝えられるよう、TeacherPaletteを開発しました。",
+    "founder_feedback": "先生方やICTご担当者様からのご意見・ご要望も歓迎しております。授業や研修での実際の使い方を、今後の改善に役立てたいと考えています。",
+    "founder_independent": "TeacherPaletteは個人プロジェクトとして開発・サポートしています。",
+    "founder_website": "開発者のウェブサイト",
+    "demo_title": "貴校・貴社の教育環境に合わせた活用方法をご紹介します。",
+    "demo_copy": "オンラインデモでは、TeacherPaletteの機能をご紹介し、ご質問にお答えします。授業や研修での使い方やご要望もぜひお聞かせください。",
+    "video_id": "tIS0pTS0Fcg",
+    "video_label": "TeacherPaletteの紹介動画をYouTubeで見る",
+    "video_title": "TeacherPaletteの製品紹介動画（日本語）",
+    "faq_title": "教育機関・法人向け よくある質問",
+    "faq": [
+      [
+        "学校ではどのように購入できますか？",
+        "導入準備の際に、Apple School Managerの組織IDをお知らせください。学校向けにTeacherPalette Proが割り当てられ、「Appとブック」に表示された後、権限のある管理者がカスタムAppとしてライセンスを購入できます。利用可否や配布方法はご利用環境に応じてご案内します。"
+      ],
+      [
+        "サブスクリプションでも利用できますか？",
+        "はい。Mac App Storeで公開している一般向けのTeacherPaletteをそのままダウンロードし、月額または年額のプランをお選びください。機関向けのTeacherPalette Proは買い切り型です。"
+      ],
+      [
+        "機関向けライセンスはいくらですか？",
+        "ご利用人数に応じて、より有利な価格をご提案いたします。導入予定のライセンス数とご利用環境をお知らせください。"
+      ],
+      [
+        "後からライセンスを追加できますか？",
+        "はい。必要になった時点でご相談いただければ、組織に合った追加購入方法をご案内します。"
+      ],
+      [
+        "企業や研修機関でも利用できますか？",
+        "はい。研修の内容や端末の管理方法をお知らせいただければ、ご利用環境に合わせて購入・配布方法をご案内します。"
+      ],
+      [
+        "オンラインでデモを依頼できますか？",
+        "はい。お問い合わせ種別で「オンラインデモ」を選び、見てみたい使い方などがあればお知らせください。"
+      ],
+      [
+        "機能のリクエストはできますか？",
+        "はい。教育やプレゼンテーションに携わる方、ICTご担当者様からのご要望を歓迎しています。実現したいことや、現在の作業でお困りの点をお聞かせください。"
+      ],
+      [
+        "一般向けと機関向けの違いは何ですか？",
+        "一般向けのMac App Store版では、アプリ内で個人向けのライセンスを管理します。機関向けのTeacherPalette Proは、組織での購入によって授業・プレゼンテーション用の機能を利用できる専用アプリです。"
+      ]
+    ],
+    "contact_title": "お問い合わせ",
+    "contact_copy": "貴校・貴社でのご利用目的をお聞かせください。お見積もりやオンラインデモ、導入方法についてご案内します。",
+    "form_instructions": "* は必須項目です。",
+    "name_label": "氏名",
+    "organization_label": "学校名・法人名",
+    "email_label": "メールアドレス",
+    "role_label": "役職・担当",
+    "seats_label": "導入予定ライセンス数",
+    "inquiry_label": "お問い合わせ種別",
+    "select_label": "選択してください",
+    "not_sure": "未定",
+    "inquiry_types": [
+      "機関向けライセンスのお見積もり",
+      "オンラインデモ",
+      "Apple School Managerでの導入",
+      "その他のお問い合わせ"
+    ],
+    "message_label": "お問い合わせ内容",
+    "submit_label": "お問い合わせを送信",
+    "email_subject": "TeacherPalette Pro 機関向けライセンスのお問い合わせ",
+    "sending": "送信中…",
+    "sent": "お問い合わせを送信しました。",
+    "send_error": "送信できませんでした。再度お試しいただくか、support@teacherpalette.comまでメールをお送りください。"
+  },
+  "ko": {
+    "language_name": "한국어",
+    "language_short": "한국어",
+    "og_locale": "ko_KR",
+    "title": "교육기관·기업용 TeacherPalette | Mac 강의 및 교육 지원 도구",
+    "description": "학교·대학·교육기관·기업을 위한 Mac 강의 지원 도구입니다. 화면 주석과 실시간 데모에 활용하는 TeacherPalette Pro의 라이선스, 견적, 배포 방법을 확인하세요.",
+    "skip": "본문으로 건너뛰기",
+    "language": "언어",
+    "theme": "다크 모드 전환",
+    "menu": "메뉴",
+    "features_nav": "기능",
+    "pricing_nav": "가격",
+    "label": "교육기관·기업용",
+    "resources_nav": "활용 자료",
+    "help_nav": "도움말",
+    "privacy_nav": "개인정보",
+    "terms_nav": "이용약관",
+    "footer_nav": "하단 메뉴",
+    "eyebrow": "교육기관·기업용 TeacherPalette",
+    "headline": "교육자를 지원하고,",
+    "headline_accent": "모든 설명을 더욱 효과적으로.",
+    "hero_description": "학교, 대학, 교육기관 및 기업의 강의, 연수, 프레젠테이션을 지원하는 Mac 전용 툴킷.",
+    "pricing_cta": "도입 및 가격 문의",
+    "demo_cta": "온라인 데모 신청",
+    "hero_alt": "Mac, 외부 디스플레이, Sidecar로 연결한 iPad에서 TeacherPalette를 사용하는 모습",
+    "adoption_title": "일본, 한국, 미국의 학교와 기업에서 사용하고 있습니다.",
+    "adoption_copy": "TeacherPalette는 학교 수업과 사내 교육, 프레젠테이션, 실시간 소프트웨어 데모에 활용되고 있습니다.",
+    "audience_title": "이런 곳에서 활용할 수 있습니다",
+    "audiences": [
+      [
+        "학교·대학",
+        [
+          "교실 수업",
+          "참여형 수업",
+          "강의 및 프레젠테이션",
+          "디지털 화이트보드 활용"
+        ]
+      ],
+      [
+        "연수·교육기관",
+        [
+          "기술 교육",
+          "소프트웨어 데모",
+          "실습 워크숍",
+          "강사 주도 교육 과정"
+        ]
+      ],
+      [
+        "기업의 교육·업무 팀",
+        [
+          "사내 교육",
+          "신입 직원 온보딩",
+          "제품 데모",
+          "업무 프레젠테이션"
+        ]
+      ]
+    ],
+    "toolkit_title": "더 명확한 설명을 위한 도구를 한곳에",
+    "chapters": [
+      [
+        "설명 중인 화면에 바로 필기하세요",
+        "화면 주석 도구로 슬라이드나 코드, 시연 중인 앱에 직접 표시할 수 있습니다. Sidecar로 연결한 iPad에서는 Apple Pencil로 필기할 수 있습니다.",
+        "Mac 화면 필기와 TeacherPalette의 드로잉 팔레트"
+      ],
+      [
+        "데모 중 중요한 곳으로 시선을 이끄세요",
+        "스포트라이트, 레이저 포인터, 커서 강조로 시선을 모으고, 돋보기로 작은 버튼이나 코드 한 줄을 확대하세요. 실습과 휴식 시간은 빠른 타이머로 관리할 수 있습니다.",
+        "TeacherPalette의 스포트라이트와 돋보기"
+      ],
+      [
+        "화이트보드에서 생각을 함께 펼치세요",
+        "디지털 화이트보드에서 여러 페이지에 걸쳐 그림과 도식을 그리며 설명할 수 있습니다. PDF 교재를 불러와 주석을 달고, 필기한 자료를 내보내 공유하세요.",
+        "TeacherPalette의 화이트보드와 PDF 주석 도구"
+      ]
+    ],
+    "licensing_title": "간편한 라이선스, 유연한 배포",
+    "licensing_copy": "TeacherPalette Pro는 기관이 라이선스를 구매해 조직 내에 배포하는 별도 앱입니다. 공개 Mac App Store에서 배포하는 일반 TeacherPalette 앱에서는 월간 및 연간 구독도 이용할 수 있습니다.",
+    "license_items": [
+      [
+        "Apple School Manager",
+        "교육기관에 앱이 제공되면 Apple School Manager의 ‘앱 및 도서’에서 맞춤형 앱으로 구매할 수 있습니다. 배포 방법은 기관의 Apple 환경과 기기 관리 정책에 따라 달라집니다."
+      ],
+      [
+        "일회성 구매",
+        "기관에서 필요한 수량만큼 일회성 구매 방식으로 라이선스를 구매합니다."
+      ],
+      [
+        "정기 구독료 없음",
+        "기관용 라이선스에는 월간 또는 연간 구독료가 발생하지 않습니다."
+      ],
+      [
+        "유연한 라이선스",
+        "현재 필요한 수량에 맞춰 도입하고, 이후 수량이 더 필요하면 추가 구매를 문의하실 수 있습니다."
+      ],
+      [
+        "개발자의 직접 지원",
+        "설정, 기술 지원, 기능 개선 요청을 개발자 Aaron Kim에게 직접 문의할 수 있습니다."
+      ]
+    ],
+    "setup_title": "기관 도입 절차",
+    "steps": [
+      [
+        "도입 문의",
+        "기관명, 사용 목적, 예상 라이선스 수량을 알려주세요. 수량이 아직 정해지지 않아도 문의하실 수 있습니다."
+      ],
+      [
+        "제품 및 활용 방법 확인",
+        "교육 환경과 요구사항을 확인합니다. 필요하시면 온라인 데모를 진행합니다."
+      ],
+      [
+        "기관 배포 준비",
+        "Apple School Manager를 사용하는 교육기관은 조직 ID를 바탕으로 맞춤형 앱 배포를 준비합니다. 기업에는 환경에 맞춰 도입 방법을 안내합니다."
+      ],
+      [
+        "라이선스 구매 및 배포",
+        "기관에서 앱을 이용할 수 있게 되면, 안내된 방식으로 라이선스를 구매하고 기관의 기기 관리 절차에 따라 Mac에 배포합니다."
+      ]
+    ],
+    "quote_title": "교육기관·기업용 라이선스",
+    "quote_lead": "정기 구독료 없는 일회성 구매 방식.",
+    "quote_copy": "사용 인원에 따라 더 경쟁력 있는 가격을 제안해 드립니다. 예상 라이선스 수량과 도입 환경을 알려주시면 견적을 안내해 드립니다.",
+    "quote_subscription": "월간과 연간 구독은 일반 TeacherPalette 앱에서 이용할 수 있습니다.",
+    "app_store_cta": "Mac App Store에서 다운로드",
+    "quote_cta": "가격 및 도입 문의",
+    "founder_role": "테크니컬 인스트럭터·독립 앱 개발자",
+    "founder_title": "교육자가 교육자를 위해 만든 도구.",
+    "founder_intro": "저는 일본 오사카를 기반으로 Salesforce에서 테크니컬 인스트럭터로 일하는 독립 앱 개발자 Aaron Kim입니다.",
+    "founder_story": "기술 교육과 프레젠테이션, 실시간 소프트웨어 데모를 진행한 경험을 바탕으로 TeacherPalette를 만들었습니다. 교육자가 평소 쓰는 자료와 앱으로 복잡한 내용을 명확하게 전달할 수 있도록 설계했습니다.",
+    "founder_feedback": "교육자와 IT 담당자 여러분의 의견과 기능 개선 요청을 환영합니다. 수업과 연수 현장에서 겪은 경험은 앞으로 제품을 개선하는 데 도움이 됩니다.",
+    "founder_independent": "TeacherPalette는 제가 개발하고 지원하는 독립 프로젝트입니다.",
+    "founder_website": "개발자 웹사이트",
+    "demo_title": "귀 기관의 교육 환경에 맞는 TeacherPalette 활용 방법을 함께 살펴보세요.",
+    "demo_copy": "온라인 데모에서 제품을 소개하고 궁금한 점에 답변해 드립니다. 교육 환경과 요구사항을 알려주시면 실제 업무에 맞는 사용 방법을 함께 살펴볼 수 있습니다.",
+    "video_id": "lZIGgZw1wJ8",
+    "video_label": "YouTube에서 TeacherPalette 소개 영상 보기 (영어)",
+    "video_title": "TeacherPalette 제품 소개 영상 (영어)",
+    "faq_title": "기관 도입 관련 자주 묻는 질문",
+    "faq": [
+      [
+        "학교에서는 어떻게 구매하나요?",
+        "도입 준비 시 Apple School Manager 조직 ID를 알려주세요. TeacherPalette Pro가 학교에 할당되어 ‘앱 및 도서’에 표시되면 권한이 있는 관리자가 맞춤형 앱 라이선스를 구매할 수 있습니다. 앱 제공 여부와 배포 방법은 기관의 Apple 환경에 따라 안내합니다."
+      ],
+      [
+        "구독으로도 이용할 수 있나요?",
+        "네. 공개 Mac App Store에서 일반 TeacherPalette 앱을 그대로 내려받고 월간 또는 연간 요금제를 선택하시면 됩니다. 기관용 TeacherPalette Pro는 일회성 구매 방식입니다."
+      ],
+      [
+        "기관용 라이선스 가격은 얼마인가요?",
+        "사용 인원에 따라 더 경쟁력 있는 가격을 제안해 드립니다. 예상 라이선스 수량과 도입 환경을 알려주세요."
+      ],
+      [
+        "나중에 라이선스를 추가로 구매할 수 있나요?",
+        "네. 필요한 수량이 늘어나면 문의해 주세요. 기관에 맞는 추가 구매 방법을 안내해 드립니다."
+      ],
+      [
+        "기업과 연수기관에서도 사용할 수 있나요?",
+        "네. 교육 용도와 기기 관리 방식을 알려주시면 기관 환경에 맞춰 구매 및 배포 방법을 안내해 드립니다."
+      ],
+      [
+        "온라인 데모를 신청할 수 있나요?",
+        "네. 문의 유형에서 ‘온라인 데모’를 선택해 주세요. 확인하고 싶은 사용 방식이 있다면 함께 알려주세요."
+      ],
+      [
+        "기능 개선을 요청할 수 있나요?",
+        "네. 교육자, 발표자, IT 담당자 여러분의 제안을 환영합니다. 어떤 작업을 하시는지, 현재 어떤 부분에서 어려움을 겪고 있는지 알려주세요."
+      ],
+      [
+        "일반 버전과 기관용 버전의 차이는 무엇인가요?",
+        "일반 Mac App Store 앱은 개인용 구매 옵션을 제공하고 앱에서 이용 권한을 관리합니다. 별도로 제공되는 기관용 TeacherPalette Pro는 기관 구매를 통해 강의 및 프레젠테이션 도구를 사용할 수 있습니다."
+      ]
+    ],
+    "contact_title": "기관 도입 문의",
+    "contact_copy": "귀 기관에서 TeacherPalette를 어떻게 활용하려는지 알려주세요. 견적, 온라인 데모, 배포 방법을 안내해 드립니다.",
+    "form_instructions": "* 표시가 있는 항목은 필수입니다.",
+    "name_label": "이름",
+    "organization_label": "기관명",
+    "email_label": "업무용 이메일",
+    "role_label": "직책",
+    "seats_label": "예상 라이선스 수량",
+    "inquiry_label": "문의 유형",
+    "select_label": "선택해 주세요",
+    "not_sure": "미정",
+    "inquiry_types": [
+      "기관용 라이선스 가격",
+      "온라인 데모",
+      "Apple School Manager 배포",
+      "일반 문의"
+    ],
+    "message_label": "문의 내용",
+    "submit_label": "문의 보내기",
+    "email_subject": "TeacherPalette Pro 기관용 라이선스 문의",
+    "sending": "보내는 중…",
+    "sent": "문의가 전송되었습니다.",
+    "send_error": "전송하지 못했습니다. 다시 시도하시거나 support@teacherpalette.com으로 메일을 보내주세요."
+  }
+}

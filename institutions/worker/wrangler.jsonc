@@ -1,0 +1,13 @@
+{
+  "name": "teacherpalette-institution-inquiry",
+  "main": "index.mjs",
+  "compatibility_date": "2026-11-24",
+  "send_email": [
+    { "name": "EMAIL" }
+  ],
+  "ratelimits": [{ "name": "RATE_LIMITER", "namespace_id": "87264501", "simple": { "limit": 5, "period": 60 } }],
+  "vars": {
+    "SENDER_EMAIL": "welcome@teacherpalette.com",
+    "RECIPIENT_EMAIL": "woosyume@gmail.com"
+  }
+}
